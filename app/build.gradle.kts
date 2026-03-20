@@ -4,7 +4,6 @@ plugins {
 
 android {
     namespace = "com.example.myapplication"
-    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.myapplication"
@@ -32,7 +31,6 @@ android {
 }
 
 dependencies {
-
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
